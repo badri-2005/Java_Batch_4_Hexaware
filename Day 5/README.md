@@ -17,11 +17,3 @@
 | 4 | Use `UPDATE` and `DELETE` with `WHERE` to correct a supplier phone number and remove discontinued SKUs. Show the `SELECT` before and after. |
 | 5 | Explore the system databases (`information_schema`, `mysql`, `performance_schema`, `sys`) and list the schema tables from `information_schema` with their engine and row count. |
 
-## Deliverables
-
-| Deliverable |
-|---|
-| `schema.sql` |
-| `seed_data.sql` |
-| ER diagram |
-| Failing-insert evidence |
